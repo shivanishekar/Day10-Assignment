@@ -1,0 +1,49 @@
+1. Advantages and Disadvantages of Experience-Based Testing
+
+Experience-Based Testing
+Experience-Based Testing is a software testing technique where test cases are designed based on the tester’s knowledge, skills, intuition, 
+and past experience rather than only relying on formal documentation or predefined test cases.
+
+The tester uses:
+          Previous project experience
+          Domain knowledge
+          Understanding of common defects
+          Analytical thinking
+
+Examples of Experience-Based Testing
+Exploratory Testing
+Error Guessing
+Checklist-Based Testing
+
+Advantages of Experience-Based Testing
+Finds Hidden Defects
+         .Experienced testers can predict problem areas easily.
+         .Helps discover defects that scripted testing may miss.
+Saves Time
+         .No need for extensive documentation.
+         .Testing can start quickly.
+Flexible Approach
+         .Tester can adapt testing based on application behavior.
+Useful When Documentation is Poor
+         .Helpful when requirements are unclear or incomplete.
+Improves Test Coverage
+         .Real-world scenarios are tested using practical knowledge.
+Effective for Complex Systems
+         .Experienced testers understand risky areas better.
+
+Disadvantages of Experience-Based Testing
+Depends on Tester Skill
+          .Quality varies based on tester experience level.
+Difficult to Repeat
+          .Tests may not be properly documented.
+Lack of Structured Process
+          .May miss systematic coverage.
+Not Suitable for Beginners
+          .Requires strong domain knowledge.
+Hard to Measure Progress
+          .No clear metrics or predefined test cases.
+Risk of Missing Requirements
+          .Important functionalities may be skipped unintentionally.
+
+Experience-based testing is powerful when performed by skilled testers,
+but it should be combined with structured testing methods for better results.
