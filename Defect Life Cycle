@@ -1,0 +1,65 @@
+2. Defect Life Cycle (Bug Life Cycle)
+
+Definition
+The Defect Life Cycle is the process through which a defect (bug) goes from identification to closure during software testing.
+It describes the different stages a defect passes through after being found.
+
+Stages of Defect Life Cycle
+1. New
+       Tester finds a defect and reports it.
+       Bug is created in the defect tracking tool (JIRA, Bugzilla).
+ Status: New
+
+2. Assigned
+          The defect is assigned to a developer for fixing.
+ Status: Assigned
+
+3. Open
+          Developer starts analyzing the defect.
+ Status: Open
+
+4. Fixed
+          Developer fixes the issue and updates the code.
+Status: Fixed
+
+5. Retest
+          Tester retests the application to verify the fix.
+Status: Retest
+
+6. Verified
+          Tester confirms the defect is resolved successfully.
+Status: Verified
+
+7. Closed
+       Bug is officially closed after successful verification.
+ Status: Closed
+
+Possible Alternate States
+          Sometimes defects move into other states:
+                          Rejected – Not a valid defect
+                          Duplicate – Same bug already exists
+                          Deferred – Fix postponed to future release
+                          Not Reproducible – Cannot recreate the issue
+
+Defect Life Cycle Flow
+New → Assigned → Open → Fixed → Retest → Verified → Closed
+
+
+Example
+
+Suppose a login button does not work:
+Tester reports bug → New
+Manager assigns developer → Assigned
+Developer analyzes → Open
+Developer fixes code → Fixed
+Tester checks again → Retest
+Works correctly → Verified
+Bug closed → Closed
+
+Importance of Defect Life Cycle
+     Ensures proper bug tracking
+     Improves product quality
+     Maintains accountability
+     Helps team communication
+
+Tracks defect status clearly
